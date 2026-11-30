@@ -1,0 +1,40 @@
+/* Блок авторов */
+.author-block {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    border-left: 5px solid #b8860b;
+    box-shadow: 0 4px 15px rgba(62, 44, 30, 0.1);
+}
+
+.author-block p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.author-block strong {
+    color: #6b4f3a;
+    display: inline-block;
+    min-width: 180px;
+    vertical-align: top;
+}
+
+.authors-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 10px 0 15px 0;
+}
+
+.authors-list li {
+    background: #f5f1ea;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border-left: 3px solid #b8860b;
+    font-weight: 600;
+    color: #3e2c1e;
+}
+
+footer p {
+    margin: 5px 0;
+}
